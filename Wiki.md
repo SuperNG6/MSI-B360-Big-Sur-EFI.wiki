@@ -9,3 +9,12 @@ https://github.com/SuperNG6/MSI-B360-10.14.5-EFI/wiki/一些常见问题的回�
 
 
 https://github.com/SuperNG6/MSI-B360-10.14.5-EFI/issues
+
+
+EFI更新后邮件通知
+
+点击Watch->Releases Only 
+
+这样在有新的EFI更新后就会有邮件通知你
+
+![](https://raw.githubusercontent.com/SuperNG6/pic/master/pic/Xnip2019-05-22_11-29-41.png)
