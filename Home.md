@@ -13,6 +13,9 @@ https://github.com/SuperNG6/MSI-B360-10.14.5-EFI/wiki/一些常见问题的回�
 
 https://github.com/SuperNG6/MSI-B360-10.14.5-EFI/issues
 
+每次更新完EFI建议重建系统缓存
+`sudo kextcache -i /`
+
 
 EFI更新后邮件通知
 
