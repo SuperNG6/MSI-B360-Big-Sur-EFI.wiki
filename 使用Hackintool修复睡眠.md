@@ -9,4 +9,4 @@ https://github.com/SuperNG6/MSI-B360-10.14.5-EFI/wiki/定制USB驱动教程
 
 如果你的睡眠设置有问题，图片上绿色的部分应该在你那里应该是红色
 
-![](https://raw.githubusercontent.com/SuperNG6/pic/master/pic/Xnip2019-06-20_10-27-28.png)## 
+![](https://raw.githubusercontent.com/SuperNG6/pic/master/pic/Xnip2019-06-20_10-27-28.png)
