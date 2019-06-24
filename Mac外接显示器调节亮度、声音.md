@@ -20,9 +20,9 @@ https://sleele.com/2018/11/27/mac外接显示器调节亮度、声音/
 <!-- /wp:heading -->
 
 <!-- wp:heading -->
-<h2>音量+ 增加声音</h2>
+<h2>音量+/F12 增加声音</h2>
 <!-- /wp:heading -->
 
 <!-- wp:heading -->
-<h2>音量- 降低声音</h2>
+<h2>音量-/F11 降低声音</h2>
 <!-- /wp:heading -->
