@@ -18,3 +18,11 @@
 
 官方下载地址：http://cvad-mac.narod.ru/files/Kext_Utility.app.v2.6.6.zip
 ![](https://raw.githubusercontent.com/SuperNG6/pic/master/pic/KUrepair.png)
+
+
+## Etcher
+
+官网：https://www.balena.io/etcher/
+
+官方下载地址：官网自行选择下载版本
+![](https://raw.githubusercontent.com/SuperNG6/pic/master/pic/Xnip2019-07-14_11-03-13.png）
