@@ -11,3 +11,10 @@
 
 官方下载地址：https://mackie100projects.altervista.org/apps/cloverconf/download-new-build.php?version=global
 ![](https://raw.githubusercontent.com/SuperNG6/pic/master/pic/Xnip2019-06-20_10-42-49.png)
+
+## Kext Utility
+
+官网：http://cvad-mac.narod.ru/index/0-4
+
+官方下载地址：http://cvad-mac.narod.ru/files/Kext_Utility.app.v2.6.6.zip
+![](https://raw.githubusercontent.com/SuperNG6/pic/master/pic/KUrepair.png)
